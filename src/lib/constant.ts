@@ -1,7 +1,7 @@
 export const BUSINESS = {
   name: "RuangPintar",
   tagline: "Teman Belajar, Pendamping Prestasi",
-  whatsapp: "6289687548377  ",
+  whatsapp: "6289687548377",
   price: 50000,
   experience: "3+ tahun",
   serviceArea: "Bangil, Beji, dan sekitarnya",
